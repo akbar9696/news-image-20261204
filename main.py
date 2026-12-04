@@ -19,7 +19,7 @@ MAX_BYTES = 1024 * 1024
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 # Pinned digest of the final entry.png produced by generate.py.
 # If the image is regenerated, this pin must be updated to match.
-EXPECTED_SHA256 = "5b7e7e7deaed109d352cd95394f1fef4313a9a23b23d974d1f23757d3b4fdc42"
+EXPECTED_SHA256 = "e2374ff32dd6772db7a49981adcc1748511ac1b030375d29a848273f615cbd7c"
 
 
 def fail(message):
