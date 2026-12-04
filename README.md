@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/news-image-20261204/akbar9696/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 One day's world news in one image: **Friday 4 December 2026**, as a
-front page. Ten stories, all first reported on 4 December 2026, across
+front page. Eleven stories, all first reported on 4 December 2026, across
 five regions. Drawn by hand with Pillow — no photographs, no garbled
 text, legible at about 300 pixels across.
 
@@ -13,7 +13,7 @@ Bounty: https://make.fun/bounty/news-image-20261204
 
 ## The image
 
-`entry.png` — 1024×1024, 147,780 bytes.
+`entry.png` — 1024×1024, 148,590 bytes.
 
 - **Masthead:** THE WORLD TODAY — Friday 4 December 2026.
 - **Top 3:** Kyiv mourns its dead · Kim comes home · Italy stops for a day.
@@ -22,6 +22,7 @@ Bounty: https://make.fun/bounty/news-image-20261204
 - **Stories 4–10:** Yoon gets 23 years · Woolworths' fake drops ·
   Paris hunts the shadow fleet · Bolton's day in court ·
   UN condemns Nyala strike · US jobs due today · Seoul surges on chips.
+- **Also today:** RBI hikes its repo rate 50 bps to 6.00%.
 - **NOT TODAY strip:** big news with the wrong date, deliberately left out —
   Nvidia chief's Senate hearing (Thu 3 Dec), Trump signs permits law
   (Thu 3 Dec), González returns to Venezuela (Thu 3 Dec),
@@ -43,6 +44,7 @@ Bounty: https://make.fun/bounty/news-image-20261204
 | 8 | UN chief condemns drone hit on an aid guesthouse in Nyala, Darfur; no one hurt | UN; ReliefWeb; Al Jazeera |
 | 9 | US November jobs report due 8:30am ET; ~90,000 jobs expected, jobless 4.1% | Morningstar; Newsquawk; Investopedia |
 | 10 | KOSPI opens 1.83% higher at 5,619 as chip stocks rally | Yonhap; Korea JoongAng Daily |
+| 11 | RBI hikes its repo rate 50 bps to 6.00% as inflation tops 6% | RBI (official); The Hindu BusinessLine; FXStreet |
 
 ## Files
 
