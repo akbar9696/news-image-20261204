@@ -297,7 +297,7 @@ def main():
            "PRICE: FREE", font=F_MAST2, fill=GREY)
     d.line([16, 108, W - 16, 108], fill=INK, width=3)
     d.text((16, 116), "FRIDAY 4 DECEMBER 2026", font=F_DATE, fill=RED)
-    right = "ONE DAY \u00b7 TEN STORIES \u00b7 ALL FIRST REPORTED TODAY"
+    right = "ONE DAY \u00b7 ELEVEN STORIES \u00b7 ALL FIRST REPORTED TODAY"
     d.text((W - 16 - d.textlength(right, font=F_SUB), 122), right,
            font=F_SUB, fill=GREY)
     d.line([16, 148, W - 16, 148], fill=INK, width=2)
@@ -362,14 +362,16 @@ def main():
     d.text((tx, y + 2), s["region"], font=F_TAG, fill=s["color"])
     y2 = text_block(d, tx, y + 20, s["head"], F_H2, tw, 22)
     text_block(d, tx, y2 + 2, s["cap"], F_C2, tw, 16)
-    # regions box
+    # also-today box (story 11 + where today happened)
     bx = 16 + col2_w + 16
     d.rectangle([bx, y, bx + col2_w, y + 88], outline=INK, width=2)
-    d.text((bx + 12, y + 8), "WHERE TODAY HAPPENED", font=F_TAG, fill=RED)
-    text_block(d, bx + 12, y + 30,
-               "EUROPE: Kyiv \u00b7 Rome \u00b7 Paris  |  ASIA: Beijing \u00b7 Seoul  |  "
-               "N. AMERICA: Washington \u00b7 Greenbelt  |  OCEANIA: Sydney  |  AFRICA: Nyala",
-               F_C2, col2_w - 24, 17)
+    d.text((bx + 12, y + 6), "ALSO TODAY", font=F_TAG, fill=RED)
+    text_block(d, bx + 12, y + 26,
+               "11 \u00b7 NEW DELHI \u2014 RBI hikes its repo rate 50 bps to 6.00% as inflation tops 6%. OFFICIAL",
+               F_C2, col2_w - 24, 15)
+    text_block(d, bx + 12, y + 56,
+               "WHERE: Kyiv \u00b7 Rome \u00b7 Paris \u00b7 Beijing \u00b7 Seoul \u00b7 Washington \u00b7 Sydney \u00b7 Nyala",
+               F_C2, col2_w - 24, 15)
 
     # ---- NOT TODAY strip ----
     y = 846
